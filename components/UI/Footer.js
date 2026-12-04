@@ -47,7 +47,8 @@ export default function Footer() {
               <h3>Godziny otwarcia</h3>
               <ul>
                 <li>poniedziałek - piatęk: 10-18</li>
-                <li>sobota: 10-14</li>
+                <li>sobota: 10-16</li>
+                <li>niedziela: 10-16</li>
               </ul>
             </div>
           </address>
